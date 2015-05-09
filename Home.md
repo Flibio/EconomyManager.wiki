@@ -6,6 +6,6 @@ EconomyManager is an API plugin for a Sponge Minecraft server. It is used to lin
 
 [Interface Methods](https://github.com/Flibio/EconomyManager/wiki/Economy-Interface-Methods)
 
-[(API Methods](https://github.com/Flibio/EconomyManager/wiki/EconomyAPI-Methods)
+[API Methods](https://github.com/Flibio/EconomyManager/wiki/EconomyAPI-Methods)
 
 [Implementation in Plugins](https://github.com/Flibio/EconomyManager/wiki/Implementing-EconomyManager)
