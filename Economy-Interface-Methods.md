@@ -1,6 +1,6 @@
 ## EconomyManager API Methods
 
-This page provides a list of all the methods that are found in EconomyManager's API. These methods are declared by EconomyManager, but overwritten by the economy plugin installed on the server.
+This page provides a list of all the methods that are found in EconomyManager's Economy interface. These methods are declared by EconomyManager, but overwritten by the economy plugin installed on the server.
 
 ##### getEconomyName()
 
